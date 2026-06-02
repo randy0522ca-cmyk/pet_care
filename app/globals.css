@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #243238;
+  --muted: #68777d;
+  --line: #dfe8e6;
+  --paper: #fffdf8;
+  --soft: #f4faf7;
+  --teal: #0f8a7a;
+  --teal-dark: #08665b;
+  --coral: #ef7d63;
+  --sun: #f4c95d;
+  --leaf: #79b971;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(244, 201, 93, 0.16), transparent 30rem),
+    linear-gradient(180deg, #fffdf8 0%, #f8fbf7 42%, #fffdf8 100%);
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", Arial, sans-serif;
+}
+
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+@theme {
+  --color-ink: #243238;
+  --color-muted: #68777d;
+  --color-line: #dfe8e6;
+  --color-paper: #fffdf8;
+  --color-soft: #f4faf7;
+  --color-teal: #0f8a7a;
+  --color-teal-dark: #08665b;
+  --color-coral: #ef7d63;
+  --color-sun: #f4c95d;
+  --color-leaf: #79b971;
+  --shadow-soft: 0 18px 45px rgba(24, 45, 49, 0.14);
+}
