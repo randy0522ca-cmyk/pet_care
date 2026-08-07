@@ -41,6 +41,135 @@ textarea {
   font: inherit;
 }
 
+.game-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px 64px;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(79, 209, 197, 0.16), transparent 40rem),
+    linear-gradient(180deg, #0b1d3a 0%, #10294d 100%);
+}
+
+.game-page-inner {
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.game-back {
+  align-self: flex-start;
+  color: #9fd8ff;
+  text-decoration: none;
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+}
+
+.game-back:hover {
+  text-decoration: underline;
+}
+
+.game-title {
+  color: #fdfdfd;
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  margin: 0 0 4px;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+}
+
+.game-wrap {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.game-hud {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  justify-content: space-between;
+  color: #eaf6ff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
+  padding: 0 4px;
+}
+
+.game-stage {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  border: 2px solid rgba(255, 255, 255, 0.14);
+  touch-action: none;
+}
+
+.game-stage canvas {
+  display: block;
+  background: #0b1d3a;
+}
+
+.game-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  padding: 24px;
+  background: rgba(6, 16, 34, 0.72);
+  backdrop-filter: blur(2px);
+}
+
+.game-overlay h2 {
+  color: #fff;
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.game-overlay p {
+  color: #cfe4f7;
+  font-size: 0.9rem;
+  margin: 0;
+  max-width: 300px;
+  line-height: 1.5;
+}
+
+.game-overlay button {
+  margin-top: 4px;
+  padding: 10px 28px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #4fd1c5, #2b9d8f);
+  color: #06231f;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(79, 209, 197, 0.35);
+}
+
+.game-overlay button:hover {
+  filter: brightness(1.06);
+}
+
+.game-hint {
+  color: #a9c3dc;
+  font-size: 0.82rem;
+  text-align: center;
+  max-width: 420px;
+  margin: 4px 0 0;
+}
+
 @theme {
   --color-ink: #243238;
   --color-muted: #68777d;
